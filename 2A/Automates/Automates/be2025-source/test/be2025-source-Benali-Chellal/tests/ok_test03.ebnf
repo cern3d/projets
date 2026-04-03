@@ -1,6 +1,0 @@
-
-<expression> ::= 
-             PAROUV <expression> PARFER 
-             | <elementaire> .
-
-<elementaire> ::= [MINUS] NUMBER .
